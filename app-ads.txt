@@ -128,3 +128,4 @@ appnexus.com, 16525, RESELLER, f5ab79cb980f11d1
 blasto.ai, 585, RESELLER, 7e936b1feafdaa61
 media.net, 8CUIQQN13, RESELLER
 appnexus.com, 16641, RESELLER, f5ab79cb980f11d1
+google.com, pub-6589272823210777, DIRECT, f08c47fec0942fa0
